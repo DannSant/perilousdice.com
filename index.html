@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perilous Dice — Games of risk, ruin and glory</title>
+  <meta name="description" content="Perilous Dice is an independent game studio making RPGs, roguelites, strategy and survival games. Our first game: Flames of Faith.">
+  <meta name="theme-color" content="#0F0C11">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Social cards -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Perilous Dice">
+  <meta property="og:title" content="Perilous Dice — Games of risk, ruin and glory">
+  <meta property="og:description" content="Independent studio making RPGs, roguelites, strategy and survival games. First game: Flames of Faith.">
+  <meta property="og:url" content="https://perilousdice.com/">
+  <meta property="og:image" content="https://perilousdice.com/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@perilousdice">
+
+  <style>
+    @font-face {
+      font-family: "Cinzel";
+      src: url("assets/fonts/Cinzel.ttf") format("truetype");
+      font-weight: 400 900;
+      font-display: swap;
+    }
+    :root {
+      --blood: #B01E2E;
+      --ember: #7A1220;
+      --grave: #1C171B;
+      --bone: #EFE5D0;
+      --night: #0F0C11;
+      --glory: #C9A24E;
+      --muted: #b8ad98;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--night);
+      background-image: radial-gradient(ellipse at 50% 0%, #2a1016 0%, var(--night) 60%);
+      background-attachment: fixed;
+      color: var(--bone);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+    }
+    a { color: var(--bone); }
+    a:hover { color: var(--glory); }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+    header.hero {
+      min-height: 86vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 48px 0 32px;
+    }
+    .hero img { width: min(360px, 78vw); height: auto; }
+    .tagline {
+      font-family: "Cinzel", serif; font-weight: 400;
+      letter-spacing: .22em; text-transform: uppercase;
+      color: var(--glory); font-size: clamp(13px, 2.2vw, 17px);
+      margin: 28px 0 0;
+    }
+    .rule { width: 64px; height: 1px; background: var(--glory); opacity: .6; margin: 28px auto; border: 0; }
+    .scroll { color: var(--muted); text-decoration: none; font-size: 14px; letter-spacing: .1em; }
+
+    section { padding: 56px 0; }
+    h2 {
+      font-family: "Cinzel", serif; font-weight: 900; letter-spacing: .06em;
+      text-transform: uppercase; font-size: clamp(24px, 4vw, 32px); margin: 0 0 8px;
+    }
+    .kicker {
+      font-family: "Cinzel", serif; letter-spacing: .22em; text-transform: uppercase;
+      color: var(--glory); font-size: 13px; margin: 0 0 6px;
+    }
+
+    .game {
+      border: 1px solid #3a1c22; border-radius: 6px;
+      background: linear-gradient(180deg, rgba(176,30,46,.10), rgba(28,23,27,.6));
+      padding: 32px;
+    }
+    .game p.pitch { font-size: 18px; margin: 12px 0 20px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; padding: 0; list-style: none; }
+    .tags li { border: 1px solid #4a2a30; border-radius: 999px; padding: 2px 12px; font-size: 14px; color: var(--muted); }
+    .btn {
+      display: inline-block; font-family: "Cinzel", serif; font-weight: 700; letter-spacing: .08em;
+      text-transform: uppercase; text-decoration: none; font-size: 15px;
+      background: var(--blood); color: var(--bone); padding: 12px 22px; border-radius: 4px;
+      border: 1px solid var(--blood);
+    }
+    .btn:hover { background: var(--ember); color: var(--bone); }
+    .btn.disabled { background: transparent; color: var(--muted); border-color: #4a2a30; cursor: default; }
+
+    .about p { color: #ddd2bd; max-width: 640px; }
+
+    .links { display: flex; flex-wrap: wrap; gap: 12px 28px; padding: 0; list-style: none; }
+    .links a { text-decoration: none; border-bottom: 1px solid #4a2a30; }
+    .links a:hover { border-color: var(--glory); }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+      .wrap { padding: 0 16px; }
+      .game { padding: 22px 18px; }
+      .game p.pitch { font-size: 16px; }
+      section { padding: 40px 0; }
+    }
+    footer {
+      padding: 40px 0 56px; text-align: center; color: var(--muted); font-size: 14px;
+    }
+    footer img { width: 40px; height: 40px; opacity: .85; display: block; margin: 0 auto 12px; }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <img src="assets/pd_stacked_reverse.svg" alt="Perilous Dice">
+      <p class="tagline">Games of risk, ruin and glory</p>
+      <hr class="rule">
+      <a class="scroll" href="#games">Our first game ↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="games">
+      <div class="wrap">
+        <div class="game">
+          <p class="kicker">Our first game</p>
+          <h2>Flames of Faith</h2>
+          <p class="pitch">The Flames of Faith have gone dark, and the Miasma is spreading. Walk the Pilgrimage of the Flame as one of three pilgrims, survive waves of Drekos and Miasma creatures, keep your Grace from falling to Corruption, and build a storm of holy fire from relics and Glyphs.</p>
+          <ul class="tags">
+            <li>Action roguelite</li>
+            <li>Isometric</li>
+            <li>Dark fantasy</li>
+            <li>PC · Steam</li>
+          </ul>
+          <!-- TODO: when the Steam page is live, replace with:
+               <a class="btn" href="https://store.steampowered.com/app/APP_ID/">Wishlist on Steam</a> -->
+          <span class="btn disabled">Coming soon to Steam</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about">
+      <div class="wrap">
+        <p class="kicker">The studio</p>
+        <h2>Roll the dice</h2>
+        <p>Perilous Dice is an independent studio making RPGs, roguelites, strategy and survival games: the kind where every choice is a gamble, defeat teaches you something, and a lucky run feels earned.</p>
+        <p>Our name comes from <em>Dados Peligrosos</em>, a dice game played in Kanator, the world of <em>Flames of Faith</em>.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="wrap">
+        <p class="kicker">Find us</p>
+        <ul class="links">
+          <li><a href="mailto:hello@perilousdice.com">hello@perilousdice.com</a></li>
+          <li><a href="mailto:press@perilousdice.com">Press: press@perilousdice.com</a></li>
+          <li><a href="https://x.com/perilousdice" rel="me">X: @perilousdice</a></li>
+          <!-- TODO: uncomment once the accounts exist
+          <li><a href="https://www.youtube.com/@perilousdice" rel="me">YouTube</a></li>
+          <li><a href="https://discord.gg/INVITE">Discord</a></li>
+          -->
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/pd_mark_reverse.svg" alt="">
+    Perilous Dice · Independent games
+  </footer>
+
+</body>
+</html>
